@@ -6,7 +6,7 @@ JUAN --> index
 
 RAUL --> GTA VI, GTA IV, Vice City
 
-BRAIS --> CSS , GTA V 
+BRAIS --> GTA V , GTA San Andreas
 
 
 -- RECURSOS --
