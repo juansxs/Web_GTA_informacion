@@ -7,7 +7,7 @@
     background-color: white;
     width: auto;
     border-radius: 15px;
-    padding: 5px;
+    padding: 5px 25px;
     margin: 15px;
     
 }
@@ -15,7 +15,7 @@
 .texto{
     text-align: center;
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    
+    padding: 5px 25px;
     margin: 20px;
     margin-top: 20px;
 }
