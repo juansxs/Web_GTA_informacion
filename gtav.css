@@ -21,13 +21,13 @@
 }
 
 .divImagenes{
-    display: grid;
+    display: flex;
     justify-content: center;
 }
 .imagenes{
     
-    width: 500px;
-    height: 270px;
+    width: 750px;
+    height: 500px;
     margin: 5px;
 }
 
