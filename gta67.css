@@ -1,22 +1,55 @@
+body {
+    background: linear-gradient(180deg, #F28627, #F2D541, #675DA6, #592529, #730710);
+    font-family: Arial, sans-serif;
+    padding: 20px 50px;
+    color: #111;
+}
+
 img {
     width: 300px;
     height: 250px;
+    object-fit: cover;
+    border-radius: 30px;
 }
 
 .imagenes {
-    margin: 50px;
-}
-.imagen1 {
-    float: left;
-    display: block;
+    display: flex;
+    justify-content: space-around;
+    margin: 50px 0;
 }
 
-.imagen2 {
-    float: left;
+/* Centra la imagen que está fuera del div .imagenes */
+.imagen-unica {
     display: block;
+    margin: 40px auto;
 }
-body {
-  
-    background: linear-gradient(180deg, #F28627, #F2D541, #675DA6, #592529, #730710);
 
+/* Contenedor que centra el video */
+.video-container {
+    display: flex;
+    justify-content: center;
+    margin: 50px 0;
+}
+
+/* Estilo del reproductor de YouTube a juego con tus imágenes */
+.video-container iframe {
+    width: 100%;
+    max-width: 640px;
+    aspect-ratio: 16 / 9; /* Mantiene la proporción panorámica en cualquier pantalla */
+    border-radius: 30px;  /* Mismo redondeo que tus fotos */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+
+.boton-volver {
+    display: inline-block;
+    color: #F2D541;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.boton-volver:hover {
+    text-decoration: underline;
 }
