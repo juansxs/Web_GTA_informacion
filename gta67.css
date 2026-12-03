@@ -15,3 +15,8 @@ img {
     float: left;
     display: block;
 }
+body {
+  
+    background: linear-gradient(180deg, #81660b, #d4a710, #741caf);
+
+}
