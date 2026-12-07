@@ -8,13 +8,12 @@
     width: auto;
     border-radius: 15px;
     padding: 5px 25px;
-    margin: 15px;
-    
+    margin: 10px auto;
+    max-width: 1600px;
 }
 
 .texto{
-    text-align: center;
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-family:Arial, Helvetica, sans-serif;
     padding: 5px 25px;
     margin: 20px;
     margin-top: 20px;
@@ -22,13 +21,19 @@
 
 .divImagenes{
     display: flex;
-    justify-content: center;
+    justify-content:center;
+    align-items: center;
+    gap: 90px;
 }
 .imagenes{
     
     width: 750px;
     height: 422px;
     margin: 5px;
+    border-radius: 15px;
+    border-color:black;
+    border-style:groove;
+    
 }
 
 .titulo{
@@ -41,5 +46,14 @@
 
 .link{
     color: aliceblue;
+}
+
+.imagenesVerticales{
+    width: 750px;
+    height: 422px;
+    margin: 5px;
+    border-radius: 15px;
+    border-color:black;
+    border-style:groove;
 }
 
