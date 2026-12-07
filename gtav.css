@@ -43,17 +43,39 @@
     color: azure;
 
 }
+.link {
+  text-align: center;
+}
 
-.link{
-    color: aliceblue;
+.link a,
+.link a:visited,
+.link a:hover,
+.link a:active {
+  color: yellow;
+  font-size: 25px;
 }
 
 .imagenesVerticales{
-    width: 750px;
-    height: 422px;
+    width: 471px;
+    height: 640px;
     margin: 5px;
     border-radius: 15px;
     border-color:black;
     border-style:groove;
+}
+
+.imagenesMapa{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.video-youtube {
+  display: block;
+  width: 800px;
+  height: 450px;
+  margin: 20px auto;
+  border-radius: 15px;
+  overflow: hidden;
 }
 
