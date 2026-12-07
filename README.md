@@ -2,7 +2,7 @@
 = REPARTO DE TRABAJO =
 ======================
 
-JUAN --> index
+JUAN --> index, GTA III
 
 RAUL --> GTA VI, GTA IV, Vice City
 

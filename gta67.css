@@ -1,55 +1,83 @@
-body {
+:root {
     background: linear-gradient(180deg, #F28627, #F2D541, #675DA6, #592529, #730710);
-    font-family: Arial, sans-serif;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
     padding: 20px 50px;
     color: #111;
 }
 
-img {
-    width: 300px;
-    height: 250px;
-    object-fit: cover;
-    border-radius: 30px;
+.titulo {
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style: italic;
+    color: azure;
 }
 
-.imagenes {
+/* Globo de texto blanco */
+.parrafo {
+    background-color: white;
+    border-radius: 15px;
+    padding: 5px 25px;
+    margin: 10px auto;
+    max-width: 1600px;
+}
+
+.texto {
+    padding: 5px 25px;
+    margin: 20px;
+}
+
+/* Fila: imagen y globo de texto a la misma altura */
+.fila {
     display: flex;
-    justify-content: space-around;
-    margin: 50px 0;
+    align-items: center;
+    gap: 30px;
+    max-width: 1600px;
+    margin: 30px auto;
 }
 
-/* Centra la imagen que está fuera del div .imagenes */
-.imagen-unica {
-    display: block;
-    margin: 40px auto;
+/* El globo ocupa el espacio que deja la imagen */
+.fila .parrafo {
+    flex: 1;
+    margin: 0;
 }
 
-/* Contenedor que centra el video */
+/* Imágenes */
+.imagen {
+    width: 500px;
+    height: 340px;
+    object-fit: cover;
+    border-radius: 15px;
+    border-color: black;
+    border-style: groove;
+}
+
+/* Vídeo */
 .video-container {
     display: flex;
     justify-content: center;
     margin: 50px 0;
 }
 
-/* Estilo del reproductor de YouTube a juego con tus imágenes */
 .video-container iframe {
     width: 100%;
-    max-width: 640px;
-    aspect-ratio: 16 / 9; /* Mantiene la proporción panorámica en cualquier pantalla */
-    border-radius: 30px;  /* Mismo redondeo que tus fotos */
+    max-width: 800px;
+    aspect-ratio: 16 / 9;
+    border-radius: 15px;
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
 }
 
-
-.boton-volver {
-    display: inline-block;
-    color: #F2D541;
-    font-weight: bold;
-    text-decoration: none;
-    font-size: 18px;
-    margin-bottom: 20px;
+/* Enlace */
+.link {
+    text-align: center;
 }
 
-.boton-volver:hover {
-    text-decoration: underline;
+.link a,
+.link a:visited,
+.link a:hover,
+.link a:active {
+    color: yellow;
+    font-size: 25px;
 }
