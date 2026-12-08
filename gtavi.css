@@ -4,7 +4,16 @@
 
 h1 {
     text-align: center;
-    color: #fa0000;
+    color: #000000;
+}
+
+.párrafo{
+    background-color: white;
+    width: auto;
+    border-radius: 15px;
+    padding: 5px 25px;
+    margin: 10px auto;
+    max-width: 1600px;
 }
 
 body {
@@ -27,28 +36,19 @@ img {
     margin: 50px 0;
 }
 
-/* Centra la imagen que está fuera del div .imagenes */
-.imagen-unica {
-    display: block;
-    margin: 40px auto;
-}
-
-/* Contenedor que centra el video */
 .video-container {
     display: flex;
     justify-content: center;
     margin: 50px 0;
 }
 
-/* Estilo del reproductor de YouTube a juego con tus imágenes */
 .video-container iframe {
     width: 100%;
     max-width: 640px;
-    aspect-ratio: 16 / 9; /* Mantiene la proporción panorámica en cualquier pantalla */
-    border-radius: 30px;  /* Mismo redondeo que tus fotos */
+    aspect-ratio: 16 / 9;
+    border-radius: 30px;
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
 }
-
 
 .boton-volver {
     display: inline-block;
