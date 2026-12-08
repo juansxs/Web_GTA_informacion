@@ -1,0 +1,64 @@
+* {
+    box-sizing: border-box;
+}
+
+h1 {
+    text-align: center;
+    color: #000000;
+}
+
+.párrafo {
+    background-color: white;
+    width: auto;
+    border-radius: 15px;
+    padding: 5px 25px;
+    margin: 10px auto;
+    max-width: 1600px;
+}
+
+body {
+    background: linear-gradient(180deg, #F3D25C, #DBD0A6, #B3A374, #8B7C5B, #665B45, #463F32, #2E2922, #0F0D0C);
+    font-family: Arial, sans-serif;
+    padding: 20px 50px;
+    color: #111;
+}
+
+img {
+    width: 300px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 30px;
+}
+
+.imagenes {
+    display: flex;
+    justify-content: space-around;
+    margin: 50px 0;
+}
+
+.video-container {
+    display: flex;
+    justify-content: center;
+    margin: 50px 0;
+}
+
+.video-container iframe {
+    width: 100%;
+    max-width: 640px;
+    aspect-ratio: 16 / 9;
+    border-radius: 30px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+.boton-volver {
+    display: inline-block;
+    color: #F2D541;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.boton-volver:hover {
+    text-decoration: underline;
+}
