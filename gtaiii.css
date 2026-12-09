@@ -15,7 +15,6 @@ body {
     color: azure;
 }
 
-/* Globo de texto blanco */
 .parrafo {
     background-color: white;
     border-radius: 15px;
@@ -29,7 +28,6 @@ body {
     margin: 20px;
 }
 
-/* Fila: imagen y globo de texto a la misma altura */
 .fila {
     display: flex;
     align-items: center;
@@ -38,13 +36,11 @@ body {
     margin: 30px auto;
 }
 
-/* El globo ocupa el espacio que deja la imagen */
 .fila .parrafo {
     flex: 1;
     margin: 0;
 }
 
-/* Imágenes */
 .imagen {
     width: 500px;
     height: 340px;
@@ -54,7 +50,6 @@ body {
     border-style: groove;
 }
 
-/* Vídeo */
 .video-container {
     display: flex;
     justify-content: center;
@@ -69,7 +64,6 @@ body {
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
 }
 
-/* Enlace */
 .link {
     text-align: center;
 }
