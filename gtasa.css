@@ -1,0 +1,66 @@
+:root{
+    background:linear-gradient(180deg, #1B1035 , #5B2A6E , #D9467B , #F28C28 , #2B1B17);
+}
+
+.párrafo{
+    background-color: rgba(20, 12, 30, 0.88);
+    color: #FFE9C7;
+    width: auto;
+    border-radius: 45px 8px 45px 8px;
+    padding: 5px 25px;
+    margin: 10px auto;
+    max-width: 1600px;
+}
+
+.texto{
+    font-family:Arial, Helvetica, sans-serif;
+    padding: 5px 25px;
+    margin: 20px;
+    margin-top: 20px;
+}
+
+.divImagenes{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    gap: 90px;
+}
+.imagenes{
+    
+    width: 750px;
+    height: 422px;
+    margin: 5px;
+    border-radius: 45px 8px 45px 8px;
+    border-color:#F28C28;
+    border-style:solid;
+    
+}
+
+.titulo{
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style: italic;
+    color: #FFD38A;
+
+}
+.link {
+  text-align: center;
+}
+
+.link a,
+.link a:visited,
+.link a:hover,
+.link a:active {
+  color: yellow;
+  font-size: 25px;
+}
+
+
+.video-youtube {
+  display: block;
+  width: 800px;
+  height: 450px;
+  margin: 20px auto;
+  border-radius: 15px;
+  overflow: hidden;
+}

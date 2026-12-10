@@ -1,0 +1,77 @@
+:root {
+    background: linear-gradient(180deg, #F28627, #F2D541, #675DA6, #592529, #730710);
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px 50px;
+    color: #111;
+}
+
+.titulo {
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style: italic;
+    color: azure;
+}
+
+.parrafo {
+    background-color: white;
+    border-radius: 15px;
+    padding: 5px 25px;
+    margin: 10px auto;
+    max-width: 1600px;
+}
+
+.texto {
+    padding: 5px 25px;
+    margin: 20px;
+}
+
+.fila {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    max-width: 1600px;
+    margin: 30px auto;
+}
+
+.fila .parrafo {
+    flex: 1;
+    margin: 0;
+}
+
+.imagen {
+    width: 500px;
+    height: 340px;
+    object-fit: cover;
+    border-radius: 15px;
+    border-color: black;
+    border-style: groove;
+}
+
+.video-container {
+    display: flex;
+    justify-content: center;
+    margin: 50px 0;
+}
+
+.video-container iframe {
+    width: 100%;
+    max-width: 800px;
+    aspect-ratio: 16 / 9;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+.link {
+    text-align: center;
+}
+
+.link a,
+.link a:visited,
+.link a:hover,
+.link a:active {
+    color: yellow;
+    font-size: 25px;
+}

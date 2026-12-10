@@ -1,20 +1,7 @@
-======================
-= REPARTO DE TRABAJO =
-======================
+Web GTA información
 
-JUAN --> index
+Esta página web recorre la evolución de la saga Grand Theft Auto, desde GTA III hasta GTA VI. En la página de inicio aparece una tabla con los seis juegos, cada uno con su imagen y su título, y al pinchar en cualquiera se abre su propia página.
 
-RAUL --> GTA VI, GTA IV, Vice City
+Cada página cuenta de qué trata el juego, quiénes son sus protagonistas, cómo es la ciudad donde ocurre, qué se puede hacer en él y algunas curiosidades, e incluye imágenes y un vídeo. Cada juego tiene su propio estilo y colores para recordar su época, y todas tienen un enlace para volver al inicio.
 
-BRAIS --> GTA V , GTA San Andreas
-
-
--- RECURSOS --
-
-Color texto- fondo contraste adecuado --> https://color.adobe.com/create/color-contrast-analyzer
-Diversas funciones de paletas de colores --> https://color.adobe.com/create/color-wheel
-
-
-IMPORTANTE !!!!
-
-ANTES DE AÑADIR / COMMITEAR NINGÚN CAMBIO HACER SIEMPRE UN PULL!!!!!!!!!!!!!
+Juegos incluidos: GTA III, Vice City, San Andreas, GTA IV, GTA V y GTA VI.
